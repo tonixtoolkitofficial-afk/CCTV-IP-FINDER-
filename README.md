@@ -135,7 +135,7 @@ Reports are saved in the folder you run the tool from.
 | MAC or OS shows N/A / Unknown | Needs root access |
 | No devices found | Check that Wi-Fi is on and you are on the right network |
 
-## 🛡️ Secure your cameras
+## 🦾 Secure your cameras
 
 - Change default usernames and passwords
 - Update the camera firmware
@@ -151,7 +151,7 @@ Use this tool **only** on networks and devices that you own or have written perm
 
 <div align="center">
 
-### 💚 TONIX TOOLKIT
+###  TONIX TOOLKIT
 
 [![GitHub](https://img.shields.io/badge/Follow-GitHub-24292f?style=for-the-badge&logo=github)](https://github.com/tonixtoolkitofficial-afk)
 
